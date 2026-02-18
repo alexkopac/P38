@@ -1,0 +1,2 @@
+﻿public record UserReadDTO(Guid Id, string Name, string LastName, string Email, string PhoneNumber, DateTime DateOfBirth);
+public record UserCreateUpdateDTO(string Name, string LastName, string Email, string PhoneNumber, DateTime DateOfBirth);
